@@ -1,0 +1,15 @@
+# zero-stall-agent
+
+> Zero-Stall Agent Protocol: A drop-in, AI-readable execution specification (`AGENTS.md`, `CLAUDE.md`, `SKILL.md`) that eliminates agent stalls, permission deadlocks, and 90%+ MCP/API token burn through Tiered Pre-Flight Dry-Runs and Local-First Batch Execution.
+
+## Core Specification
+- [AGENTS.md](./AGENTS.md): Universal machine-readable agent acceleration protocol (Tier 1/2/3 routing, Zero-MCP-Loop rule, 2-strike circuit breaker, honest scope boundaries).
+- [CLAUDE.md](./CLAUDE.md): Claude Code drop-in directive file.
+- [SKILL.md](./SKILL.md): Agent Skill format for Antigravity, Cursor, and Codex.
+
+## Documentation
+- [README.md](./README.md): English overview, real Tier-3 3D WebGL benchmark (`codecity-3d`), and 10-second drop-in guide.
+- [README.zh-CN.md](./README.zh-CN.md): Chinese documentation (AI 提速与零 MCP 额度税协议).
+
+## Reproducible Tier-3 Proof-of-Work
+- [examples/codecity-3d/](./examples/codecity-3d/): Complete Three.js + TypeScript + Vite 3D GitHub Codebase City built from scratch in <3 minutes with 0 MCP calls, 0 stalls, and 1st-try clean build + headless 3-angle WebGL Playwright E2E verification.
