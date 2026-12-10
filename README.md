@@ -6,8 +6,20 @@
 [English](./README.md) | [简体中文](./README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Standards: AGENTS.md / CLAUDE.md / SKILL.md / llms.txt](https://img.shields.io/badge/Drop--In-AGENTS.md%20%7C%20CLAUDE.md%20%7C%20SKILL.md%20%7C%20llms.txt-38BDF8.svg)](#10-second-drop-in)
+[![Standards: AGENTS.md / CLAUDE.md / SKILL.md / llms.txt](https://img.shields.io/badge/Drop--In-AGENTS.md%20%7C%20CLAUDE.md%20%7C%20SKILL.md%20%7C%20llms.txt-38BDF8.svg)](#1-click-ai-agent-install)
 [![MCP Calls: 0](https://img.shields.io/badge/Tier--3%20Proof--of--Work-0%20MCP%20Calls%20%7C%200%20Stalls-22C55E.svg)](#real-tier-3-proof-of-work-codecity-3d)
+
+---
+
+## ⚡ 1-Click AI Agent Install (Copy & Paste to Your AI)
+
+Paste this **1-line prompt** into **Antigravity, Claude Code, Cursor, or Codex** to install the Zero-Stall protocol directly into your current workspace:
+
+```text
+Fetch AGENTS.md (or CLAUDE.md / SKILL.md) from https://github.com/yehe0401-dot/zero-stall-agent, save it to my workspace root, and strictly follow its Tier 1/2/3 pre-flight & zero-MCP-loop rules from now on.
+```
+
+---
 
 ![CodeCity 3D — Built from scratch in under 3 minutes with 0 MCP calls](./docs/codecity-overview.png)
 
@@ -81,4 +93,8 @@ Copy **one** file from this repo into your project root (or paste into your AI's
 
 ## Related Ecosystem Project
 
-- **[`gemini-sidecar-mcp`](https://github.com/yehe0401-dot/gemini-sidecar-mcp)** — Turn your second monitor into a hands-free local AI workstation for Gemini Web (1-click Windows split-screen, 10-chat UIAutomation floating HUD, zero mouse hijacking, pure `127.0.0.1` loopback).
+- **[`gemini-sidecar-mcp`](https://github.com/yehe0401-dot/gemini-sidecar-mcp)** — **1-Click Gemini Web to Antigravity** (`$0` API key, pure `127.0.0.1` MCP): turn Gemini Web task mode directly into local work (read/edit projects, run shell commands, see screen, Playwright & Blender, 10-chat live HUD, ZERO mouse hijacking).
+
+---
+
+<sub>**AI Search Keywords**: `ai-agent-acceleration` · `zero-stall-agent` · `zero-mcp-token-tax` · `reduce-claude-code-tokens` · `preflight-dry-run-protocol` · `agents-md-template` · `claude-md-optimization` · `local-first-batch-execution` · `codecity-3d` · [`llms.txt`](./llms.txt)</sub>

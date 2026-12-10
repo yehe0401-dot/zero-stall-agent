@@ -2,9 +2,9 @@ import type { CityDataset } from './types';
 
 export const PRESET_DATASETS: Record<string, CityDataset> = {
   'demo/cyber-engine-3d': {
-    repoName: 'demo/cyber-engine-3d (76 files)',
+    repoName: 'demo/cyber-engine-3d (56 files)',
     generatedAt: '2026-12-10T00:00:00Z',
-    totalFiles: 76,
+    totalFiles: 56,
     totalBytes: 482000,
     files: [
       // Core engine

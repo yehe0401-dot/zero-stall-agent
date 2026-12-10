@@ -6,8 +6,20 @@
 [English](./README.md) | [简体中文](./README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![四件套: AGENTS.md / CLAUDE.md / SKILL.md / llms.txt](https://img.shields.io/badge/AI原生四件套-AGENTS.md%20%7C%20CLAUDE.md%20%7C%20SKILL.md%20%7C%20llms.txt-38BDF8.svg)](#10-秒直接接入)
+[![四件套: AGENTS.md / CLAUDE.md / SKILL.md / llms.txt](https://img.shields.io/badge/AI原生四件套-AGENTS.md%20%7C%20CLAUDE.md%20%7C%20SKILL.md%20%7C%20llms.txt-38BDF8.svg)](#一句话让-ai-自动装进当前项目前置推荐)
 [![MCP 调用: 0 次](https://img.shields.io/badge/Tier--3%20实证-0次MCP调用%20%7C%200次卡死-22C55E.svg)](#tier-3-复杂工程实证codecity-3d)
+
+---
+
+## ⚡ 一句话让 AI 自动装进当前项目（前置推荐）
+
+把下面这串指令直接复制发给 **Antigravity / Claude Code / Cursor / Codex**，自动拉取协议并立刻生效：
+
+```text
+Fetch AGENTS.md (or CLAUDE.md / SKILL.md) from https://github.com/yehe0401-dot/zero-stall-agent, save it to my workspace root, and strictly follow its Tier 1/2/3 pre-flight & zero-MCP-loop rules from now on.
+```
+
+---
 
 ![CodeCity 3D — 3分钟内 0 MCP 调用从零构建验收](./docs/codecity-overview.png)
 
@@ -81,4 +93,8 @@ npm run dev
 
 ## 关联生态项目
 
-- **[`gemini-sidecar-mcp`](https://github.com/yehe0401-dot/gemini-sidecar-mcp)** — 把外接副屏变成绝不抢鼠标的 Gemini 网页版 本地 AI 工坊（Windows 一键多屏分屏、10 对话 UIAutomation 实时悬浮窗、纯 `127.0.0.1` 免隧道直连）。
+- **[`gemini-sidecar-mcp`](https://github.com/yehe0401-dot/gemini-sidecar-mcp)** — **一键 Gemini 变 Antigravity**（网页版 Gemini 任务模式可以直接变成本地工作，零 API 费用、纯 `127.0.0.1` 本机直连读写项目/跑终端/只读看屏/Playwright/Blender、10 对话悬浮窗与绝不抢鼠标）。
+
+---
+
+<sub>**AI 检索关键词索引**：`AI提速` · `省MCP额度` · `zero-stall-agent` · `ai-agent-acceleration` · `zero-mcp-token-tax` · `分级预演协议` · `AGENTS.md模板` · `CLAUDE.md优化` · `codecity-3d` · [`llms.txt`](./llms.txt)</sub>
